@@ -22,7 +22,8 @@ now u can use **uInitrd.sfs** as [miZy ram disk](https://github.com/hyphop/miZy-
 
 ## About miZy
 
-[miZy](https://github.com/hyphop/miZy) 
+
+[miZy](https://github.com/hyphop/miZy)  - tiny fast embedded linux [miZy](https://hyphop.github.io/mizy/)
 
 
 
