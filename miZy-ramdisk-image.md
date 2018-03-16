@@ -17,7 +17,13 @@
 
 ## ram disk is ready
 
-now u can use **uInitrd.sfs** as [miZy](https://github.com/hyphop/miZy-spi-image-builder) ram disk
+now u can use **uInitrd.sfs** as [miZy ram disk](https://github.com/hyphop/miZy-spi-image-builder) 
+
+
+## About miZy
+
+[miZy](https://github.com/hyphop/miZy) 
+
 
 
 
