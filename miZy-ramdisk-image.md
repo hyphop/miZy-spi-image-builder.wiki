@@ -1,4 +1,6 @@
-# make custom miZy ram disk - its very easy )
+# make custom miZy ram disk
+
+its very easy ) 
 
 ## Prepare
 
